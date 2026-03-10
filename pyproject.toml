@@ -1,0 +1,14 @@
+[project]
+name = "diffbrief"
+version = "0.1.0"
+description = "Summarize git diffs with AI"
+requires-python = ">=3.11"
+dependencies = ["openai"]
+
+[project.scripts]
+diffbrief = "diffbrief.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
